@@ -1,16 +1,40 @@
-# React + Vite
+---
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 3️⃣ Admin Panel – README.md
 
-Currently, two official plugins are available:
+```md
+# 🛠️ FBN Clothes – Admin Panel
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+An admin dashboard to manage products and orders for the ecommerce platform.
 
-## React Compiler
+## 🚀 Live Demo
+👉 https://ecom-fbn-frontend-admin.vercel.app/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+## 🧰 Tech Stack
+- React.js
+- JavaScript
+- Axios
+- CSS / Tailwind
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+- Secure admin login
+- Add new products with images
+- Manage product categories & sizes
+- List & delete products
+- View all user orders
+- Update order status in real-time
+- Role-based protected admin routes
+
+## 🔐 Admin Capabilities
+- Product management
+- Order monitoring
+- Order status updates
+- User & address visibility
+
+## 🛠️ Installation & Setup
+```bash
+git clone https://github.com/your-username/admin-repo.git
+cd admin-repo
+npm install
+npm start
